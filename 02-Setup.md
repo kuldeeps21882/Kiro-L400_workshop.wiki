@@ -5,7 +5,7 @@ Two repositories. Clone both now.
 ## Lab repository
 
 ```bash
-git clone https://github.com/ORG/kiro-l400-labs.git
+git clone https://github.com/kuldeeps21882/kiro-l400-labs.git
 cd kiro-l400-labs
 npm ci
 ```
@@ -34,7 +34,7 @@ start of the day.
 ## Lab 1 repository
 
 ```bash
-git clone https://github.com/ORG/kiro-l400-lab1.git
+git clone https://github.com/kuldeeps21882/kiro-l400-lab1.git
 ```
 
 Don't open it yet. We'll use it in the first module.
