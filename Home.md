@@ -14,20 +14,22 @@ if you haven't seen the answer.
 | Module | Page |
 |---|---|
 | M1 · Reliability | [03 Lab 1 — Diagnosis](03-Lab-1-Diagnosis) |
-| M2 · Context | [04 Lab 2 — Context Experiment](04-Lab-2-Context-Experiment) · [05 Steering Audit](05-Steering-Audit) · [06 Baseline Card](06-Baseline-Card) |
-| Deep Lab | [07 Deep Lab](07-Deep-Lab) |
-| M4 · Tools | [08 Tool Schema Review](08-Tool-Schema-Review) · [09 Lab 3](09-Lab-3-Injection) · [10 Workflow Design](10-Workflow-Design) |
-| M5 · Practice | [11 Retro](11-Retro) |
-| Closing | [13 After the Workshop](13-After-the-Workshop) |
+| M2 · Context, SDD & cost | [04 Lab 2 — Context Experiment](04-Lab-2-Context-Experiment) · [05 Steering Audit](05-Steering-Audit) · [06 Token Economics](06-Token-Economics) · [07 Baseline Card](07-Baseline-Card) |
+| Deep Lab | [08 Deep Lab](08-Deep-Lab) |
+| M4 · Tools & security | [09 Tool Schema Review](09-Tool-Schema-Review) · [10 Lab 3](10-Lab-3-Injection) · [11 Workflow Design](11-Workflow-Design) |
+| M5 · Practice | [12 Retro](12-Retro) |
+| Closing | [14 After the Workshop](14-After-the-Workshop) |
 
 ## Always useful
-- **[12 Copy-Paste Reference](12-Copy-Paste-Reference)** — every prompt, spec template,
-  hook, and command from the day, in one place.
+- **[13 Copy-Paste Reference](13-Copy-Paste-Reference)** — every prompt, spec template,
+  hook, command, and settings snippet from the day, in one place.
 
 ## What today assumes
 You've used Kiro for months. We're not covering what a spec is. We're covering how to
 make agent output *predictable* — and how to measure whether it actually is.
 
-Two things you'll compute yourself today rather than take on trust:
+Three things you'll compute yourself today rather than take on trust:
+
 1. How much context pollution costs you, as a percentage.
 2. How much your own output varies run to run on identical input.
+3. What your always-on context is costing you on every single turn.

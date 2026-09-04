@@ -39,3 +39,19 @@ Word count times 4/3 is a rough token estimate. Good enough to reason about.
 Question 3 is the test. Not "is this true" — steering files are usually true. The
 test is whether it changes behaviour for the task at hand. True and irrelevant is
 still pollution, and you now know roughly what it costs.
+
+## Second column: stability
+
+Now annotate your list with one more thing: **when did you last edit each file?**
+
+```
+   tokens   last edited   file
+   ______   ___________   ______________________
+   ______   ___________   ______________________
+   ______   ___________   ______________________
+```
+
+Size isn't the only cost property. Hold that thought — the next segment shows why the
+file you edit most often is the expensive one, even when it's small.
+
+See [Token Economics](06-Token-Economics) once we've covered it.
