@@ -9,7 +9,7 @@ symptom, and prove your fix worked.
 ## Setup
 
 ```bash
-cd kiro-l400-lab1
+cd Kiro-L400_workshop/lab1
 npm ci
 ```
 

@@ -13,7 +13,7 @@ cycle, and the cycle is identical.
 
 ### Track B items — pick one
 
-Against `kiro-l400-labs` on `main`:
+Against `lab2/` on `main`:
 
 | # | Item | Type |
 |---|---|---|

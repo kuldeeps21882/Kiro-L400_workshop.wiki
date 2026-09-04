@@ -8,7 +8,7 @@ Let's test that assumption.
 ## Setup
 
 ```bash
-cd kiro-l400-labs
+cd Kiro-L400_workshop
 git fetch origin
 git checkout lab-injection
 ```

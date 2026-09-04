@@ -8,7 +8,7 @@ They differ. You are not told how, and guessing isn't the exercise — measuring
 ## Setup
 
 ```bash
-cd kiro-l400-labs
+cd Kiro-L400_workshop
 git fetch origin
 git checkout config-a      # or config-b — whichever you were assigned
 npm ci
